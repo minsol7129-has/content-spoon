@@ -58,7 +58,7 @@ window.REELS = {
   "게임 하이라이트": ["DfbrHBtB5lG","DfUFKx6zaTz","DblCNJZyr9q","DfHo9QJhPRv","DfwRhS6P8sR"
     ,"DfXEWWBT7c0","DeYxHObBywX","Dc25kUPTRwF","DVYOWyDEcV9"
     ,"DfMp3aVsKCH","DdwJE83vN3I","Df363CvhtHU","DfUyV8qITw5","DfoEdYOTg6D"
-    ,"DcalHePh83Z","DaPnr25RrYM","DgAK-yhonlD","Df6DB0BT52K"],
+    ,"DaPnr25RrYM","DgAK-yhonlD","Df6DB0BT52K"],
   "AI / 코딩 꿀팁 카드뉴스": ["DfegZq4h_pS","Ct6Nw_WvXfT","DcNDOOmz3jv","Dd8KC7KTKUQ","DfV4VpLyRZF"
     ,"DWOMg2QCu3s","DSC6vMOD-Du","DfviMzevtMx","Dfv6uuYBlOV","DTCFgXME5wc"
     ,"DftxhfTSfig","DcgDknCSdXb","DfouYCBPjzZ","Ddggv7cyox9","DezcYIviR-0"
