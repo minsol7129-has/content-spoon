@@ -57,12 +57,12 @@ window.REELS = {
     ,"CFEHtvjgqHc","DbesMf0hgDx","DeOoh07JNc0","DfUy62ePky5","DUujFErk4x5"],
   "게임 하이라이트": ["DfbrHBtB5lG","DfUFKx6zaTz","DblCNJZyr9q","DfHo9QJhPRv","DfwRhS6P8sR"
     ,"DfXEWWBT7c0","DeYxHObBywX","Dc25kUPTRwF","DVYOWyDEcV9"
-    ,"DfMp3aVsKCH","DdwJE83vN3I","Df363CvhtHU","DfUyV8qITw5"
+    ,"DfMp3aVsKCH","DdwJE83vN3I","Df363CvhtHU"
     ,"DaPnr25RrYM","DgAK-yhonlD"],
   "AI / 코딩 꿀팁 카드뉴스": ["DfegZq4h_pS","Ct6Nw_WvXfT","DcNDOOmz3jv","Dd8KC7KTKUQ","DfV4VpLyRZF"
     ,"DWOMg2QCu3s","DSC6vMOD-Du","DfviMzevtMx","Dfv6uuYBlOV","DTCFgXME5wc"
     ,"DftxhfTSfig","DcgDknCSdXb","DfouYCBPjzZ","Ddggv7cyox9","DezcYIviR-0"
-    ,"DWLtJ_OEr50","DdvVoD7Puwk","CpZni4Qjinu","DcYNSwOzfjC","DfGCgEQtp_w"],
+    ,"DWLtJ_OEr50","DdvVoD7Puwk","DcYNSwOzfjC","DfGCgEQtp_w"],
   "절약 / 가계부 기록": ["Df4y5lXS7QQ","DKB2CRGPQ4C","C-eT04Ovm8p","DaNda3yhZel","CrahwdJppg3"
     ,"DYHN-1GzvdJ","Df1cW7nC14o","DaoX-hKz9Oq","DYMW4keTz86","DZhBw9dzU7R"
     ,"DJV_C2EynGl","DSKP__IEjFG","DZmhn-_Bvr3","DclOm9YS55i","DbsqiisiWBJ"
