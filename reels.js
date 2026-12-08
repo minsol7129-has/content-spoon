@@ -34,7 +34,7 @@ window.REELS = {
   "공부 기록 (스터디윗미)": ["C2EIx28SRH1","DRHFYDHksuV","C5ux9rLynPT","DUnxwAhieRW"
     ,"DehNtMyiZ6z","DUiQbJBkT7O","DeUeiawTlUA","Dc3U39jzXLW","DYcG0kNN4Ep"
     ,"DUZOy3PEzSy","C6s5Z2Kydq8","DXa4YJdk6s_","Dfw8BXwoLw-","Dci4m5kxPjc"
-    ,"DW38eWTAb5C","Dbu96dpJCtD","DfIH9r4zAPt","DcJH8y5TdKQ","DfSy_lQz913"],
+    ,"DW38eWTAb5C","Dbu96dpJCtD","DfIH9r4zAPt","DfSy_lQz913"],
   "반려동물 일상": ["DbTPVcsnUnC","Debwt5zIxKl","DRAMcJOklEl","DcVCohEBT4c","Df5leB2TBeQ"
     ,"C4UlBwjrI-G","Crc7y9no6hQ","DXFhEFlkzx0","DMHnLuszedr"
     ,"DNU8SzYxamf","DdajujgSx6Q","Df97cnwSqbl","C8E30wVpK0B","DfgfO4CT5MC"
@@ -65,7 +65,7 @@ window.REELS = {
     ,"DWLtJ_OEr50","DdvVoD7Puwk","DcYNSwOzfjC","DfGCgEQtp_w"],
   "절약 / 가계부 기록": ["Df4y5lXS7QQ","DKB2CRGPQ4C","C-eT04Ovm8p","DaNda3yhZel","CrahwdJppg3"
     ,"DYHN-1GzvdJ","Df1cW7nC14o","DaoX-hKz9Oq","DYMW4keTz86","DZhBw9dzU7R"
-    ,"DJV_C2EynGl","DSKP__IEjFG","DZmhn-_Bvr3","DclOm9YS55i","DbsqiisiWBJ"
+    ,"DJV_C2EynGl","DSKP__IEjFG","DZmhn-_Bvr3","DclOm9YS55i"
     ,"C8qR6F6P1mu","Df7Pe4WTvJl","DWThwLnAUfy","Df4MA7ZA2hn","Dc-cTuFsw8L"],
   "감성 사진 / 사진 꿀팁": ["DflejaDzd9b","Dfrjotqz6Ma","DemWxkph9IJ","Dfb9nW-yH8l","DSR3Q1oEqd4"
     ,"DdsfstTCePZ","DXBaDQIjyJW","DWnz-POE1Jz","C2Jjwv7r8kE","DByam-LzWKl"
