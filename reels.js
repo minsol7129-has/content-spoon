@@ -7,7 +7,7 @@
 window.REELS_START = "2026-11-16";
 
 window.REELS = {
-  "자취 요리 레시피 릴스": ["DdBV4YiRagc","DfGkvc0TRxL","DYE03JdiBBQ","DaNbKzcxn3A","DfmIRHvpC1k"
+  "자취 요리 레시피 릴스": ["DdBV4YiRagc","DfGkvc0TRxL","DYE03JdiBBQ","DfmIRHvpC1k"
     ,"Deqq054oXBj","DcgG2gKqhnX","DdK9IbaxrJa","DXp_fF2D5K3","DciZ95LvJW5"
     ,"DYCCl5kyrqg","Dd7_AuNMdfB","DQRU9IZiQA5","DSJURmLEtzt","De_pBa3AHN8"
     ,"DWfUPMjDy_f","DZKOzaNxuAR","Dd3ic60g3Dw","DLy0gYhyTvq","DfFEwRKTM1G"],
@@ -33,7 +33,7 @@ window.REELS = {
     ,"Deg5AUFTr1z","DI1VcTKTSA2","DfUNjp3gIKX","DOIdOBkj1WX","DerToPBz_vy"],
   "공부 기록 (스터디윗미)": ["C2EIx28SRH1","DRHFYDHksuV","C5ux9rLynPT","DUnxwAhieRW"
     ,"DehNtMyiZ6z","DUiQbJBkT7O","DeUeiawTlUA","Dc3U39jzXLW","DYcG0kNN4Ep"
-    ,"DUZOy3PEzSy","C6s5Z2Kydq8","DXa4YJdk6s_","Dfw8BXwoLw-","Dci4m5kxPjc"
+    ,"DUZOy3PEzSy","C6s5Z2Kydq8","DXa4YJdk6s_","Dfw8BXwoLw-"
     ,"DW38eWTAb5C","Dbu96dpJCtD","DfIH9r4zAPt","DfSy_lQz913"],
   "반려동물 일상": ["DbTPVcsnUnC","Debwt5zIxKl","DRAMcJOklEl","DcVCohEBT4c","Df5leB2TBeQ"
     ,"C4UlBwjrI-G","Crc7y9no6hQ","DXFhEFlkzx0","DMHnLuszedr"
@@ -64,7 +64,7 @@ window.REELS = {
     ,"DftxhfTSfig","DcgDknCSdXb","DfouYCBPjzZ","Ddggv7cyox9","DezcYIviR-0"
     ,"DWLtJ_OEr50","DdvVoD7Puwk","DcYNSwOzfjC","DfGCgEQtp_w"],
   "절약 / 가계부 기록": ["Df4y5lXS7QQ","DKB2CRGPQ4C","C-eT04Ovm8p","DaNda3yhZel","CrahwdJppg3"
-    ,"DYHN-1GzvdJ","Df1cW7nC14o","DaoX-hKz9Oq","DYMW4keTz86","DZhBw9dzU7R"
+    ,"Df1cW7nC14o","DaoX-hKz9Oq","DYMW4keTz86","DZhBw9dzU7R"
     ,"DJV_C2EynGl","DSKP__IEjFG","DZmhn-_Bvr3","DclOm9YS55i"
     ,"C8qR6F6P1mu","Df7Pe4WTvJl","DWThwLnAUfy","Df4MA7ZA2hn","Dc-cTuFsw8L"],
   "감성 사진 / 사진 꿀팁": ["DflejaDzd9b","Dfrjotqz6Ma","DemWxkph9IJ","Dfb9nW-yH8l","DSR3Q1oEqd4"
