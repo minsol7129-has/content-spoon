@@ -32,7 +32,7 @@ window.REELS = {
     ,"DZ7djPZN90c","DN5NIVwEm5w","DWFPq1zksDh","Cvm8mHKMSPQ","Df4WEfOSGEF"
     ,"Deg5AUFTr1z","DI1VcTKTSA2","DfUNjp3gIKX","DOIdOBkj1WX","DerToPBz_vy"],
   "공부 기록 (스터디윗미)": ["C2EIx28SRH1","DRHFYDHksuV","C5ux9rLynPT","DUnxwAhieRW"
-    ,"DehNtMyiZ6z","DUiQbJBkT7O","DeUeiawTlUA","Dc3U39jzXLW","DYcG0kNN4Ep"
+    ,"DehNtMyiZ6z","DUiQbJBkT7O","Dc3U39jzXLW","DYcG0kNN4Ep"
     ,"DUZOy3PEzSy","C6s5Z2Kydq8","DXa4YJdk6s_","Dfw8BXwoLw-"
     ,"DW38eWTAb5C","Dbu96dpJCtD","DfIH9r4zAPt","DfSy_lQz913"],
   "반려동물 일상": ["DbTPVcsnUnC","Debwt5zIxKl","DRAMcJOklEl","DcVCohEBT4c","Df5leB2TBeQ"
@@ -41,7 +41,7 @@ window.REELS = {
     ,"Dd1TPQlJbQ6","DftoguDJxlW","DYqgA1eTk_A","CTaE9QHp_KX","DWgVkFjkbey"],
   "방꾸미기 Before/After": ["DRgh8tdkg_N","Deob1pLSCvq","Dbsff5-zKeB","DaK1GtGhj7v","DVcFxqAkiu4"
     ,"DUNGgGOkVp5","DfCRZnTSJgW","Ddd2Isyvl1y","DZmo2VOSBsA","DeHMP2axAUt"
-    ,"Dfd88RIB41y","DfEopOOznBp","DcYohgRhKEQ","DewXYBgB6xa","Dey3YTHNNlt"
+    ,"Dfd88RIB41y","DcYohgRhKEQ","DewXYBgB6xa","Dey3YTHNNlt"
     ,"DaK0ZbKzAFc","Df6_rBpy0-o","DUImwUSD4lJ","DYUqBKBpWYv","Dev6LUMR4oj"],
   "책 리뷰 카드뉴스": ["Df5iawOTktY","DVbIGHtEcbn","De_43FQyyUX","DQRbqxJAVXD","DeOf5W-Obe6"
     ,"Degs8s9CDYX","Dd8vj9kvtYc","DZCggxsJyDW","Ddl-bU7CxDG","DIyIShsTNSN"
