@@ -34,7 +34,7 @@ window.REELS = {
   "공부 기록 (스터디윗미)": ["C2EIx28SRH1","DRHFYDHksuV","C5ux9rLynPT","DUnxwAhieRW"
     ,"DehNtMyiZ6z","DUiQbJBkT7O","Dc3U39jzXLW","DYcG0kNN4Ep"
     ,"DUZOy3PEzSy","C6s5Z2Kydq8","DXa4YJdk6s_","Dfw8BXwoLw-"
-    ,"DW38eWTAb5C","Dbu96dpJCtD","DfIH9r4zAPt","DfSy_lQz913"],
+    ,"DW38eWTAb5C","Dbu96dpJCtD","DfIH9r4zAPt"],
   "반려동물 일상": ["DbTPVcsnUnC","Debwt5zIxKl","DRAMcJOklEl","DcVCohEBT4c","Df5leB2TBeQ"
     ,"C4UlBwjrI-G","Crc7y9no6hQ","DXFhEFlkzx0","DMHnLuszedr"
     ,"DNU8SzYxamf","DdajujgSx6Q","Df97cnwSqbl","C8E30wVpK0B","DfgfO4CT5MC"
