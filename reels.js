@@ -18,7 +18,7 @@ window.REELS = {
   "여행 브이로그": ["DYUKr3zz6Rs","DXCAH3OktAc","DcQf91EhTvb","DUIqVewEhqb","DPv2siKEXEO"
     ,"DRBoZ6mk3eQ","DdSOeAMy6-i","DLPs2NjznDU","DeymuypyKW3","DfPSVw_AeFk"
     ,"Dd3dvG0SryG","DTh9WMfk8lL","DewNybIvzz3","Dei6MzXvSnr","DS9jlsLkkJM"
-    ,"Dejh1swp3cW","Dbm9v7dHEuf","DMaFNLnv98B","DZ5Eb5-w4fU","Dbab8AjyuK0"],
+    ,"Dejh1swp3cW","Dbm9v7dHEuf","DMaFNLnv98B","Dbab8AjyuK0"],
   "데일리 코디 (OOTD)": ["C_sRjm-JqqC","DYUOz-YJInx","CyI3_vevrbf","Dey9KlSSJoq","DRwjVnxDxBi"
     ,"DejlgbSpYvz","DYdpEaTtOj4","DfrcPUHSSDu","DZXQk2Zx9Mp","DfWsG1uPUAs"
     ,"DUNaaUrCdFV","DPdv6JUAfUv","C0DkSHsPmk6","DVVEaRkkvDE","DfUkMpvpsj1"
