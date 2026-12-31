@@ -69,6 +69,6 @@ window.REELS = {
     ,"C8qR6F6P1mu","Df7Pe4WTvJl","DWThwLnAUfy","Df4MA7ZA2hn","Dc-cTuFsw8L"],
   "감성 사진 / 사진 꿀팁": ["DflejaDzd9b","Dfrjotqz6Ma","DemWxkph9IJ","Dfb9nW-yH8l","DSR3Q1oEqd4"
     ,"DdsfstTCePZ","DXBaDQIjyJW","DWnz-POE1Jz","C2Jjwv7r8kE","DByam-LzWKl"
-    ,"DF6lGwRzBnh","C2oj7m5vOH9","Dawebt1kQ-D","Cve_X1GNz3L","Dfo-KxcylZ9"
+    ,"DF6lGwRzBnh","C2oj7m5vOH9","Dawebt1kQ-D","Cve_X1GNz3L"
     ,"DL96bsdp86g","C0thUY1Jk0i","C0ER3_Sv3WO","C26eI66vdxj","DB6BM16SWwr"]
 };
